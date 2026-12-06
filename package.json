@@ -1,0 +1,13 @@
+{
+  "name": "seositecheckup-free",
+  "version": "1.0.0",
+  "description": "Free, zero-paywall SEO Site Checkup platform — 61+ SEO tools, AI & LLM visibility, deep domain analysis, competitor comparison, monitoring, and white-label reports.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
